@@ -1,0 +1,1 @@
+# Simulador de Home Broker — Sistema de Negociação de Ativos Financeiros
